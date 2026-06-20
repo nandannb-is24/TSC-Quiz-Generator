@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TSC Quiz Generator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>TSC Quiz Generator</h1>
+        <p>Answer 40 random questions in one quiz. Pick an option and view the correct answer immediately.</p>
+      </header>
+
+      <div id="status" class="status">Loading questions…</div>
+
+      <main id="quiz" class="quiz hidden">
+        <div class="progress">
+          <span>Question <strong id="current-number">0</strong> of <strong id="total-number">0</strong></span>
+          <span class="progress-note">40 question quiz | Answer each to reveal the correct response</span>
+        </div>
+
+        <section class="card" id="question-card">
+          <h2 id="question-text"></h2>
+          <div id="options" class="options"></div>
+          <div id="answer-feedback" class="feedback hidden"></div>
+        </section>
+
+        <div class="actions">
+          <button id="next-button" class="btn" disabled>Next Question</button>
+          <button id="restart-button" class="btn secondary hidden">Restart Quiz</button>
+        </div>
+      </main>
+
+      <section id="result-window" class="result-window hidden">
+        <div class="card result-card">
+          <h2>Quiz Complete</h2>
+          <p id="result-text">You answered 0 out of 40 correctly.</p>
+          <div class="actions">
+            <button id="result-restart-button" class="btn">Restart Quiz</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script src="quiz.js"></script>
+  </body>
+</html>
