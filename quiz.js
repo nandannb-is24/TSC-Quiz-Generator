@@ -148,7 +148,7 @@ function startQuiz() {
 }
 
 function loadQuestions() {
-  return fetch('./data/all_questions.json')
+  return fetch('/data/all_questions.json')
     .then((response) => {
       if (!response.ok) {
         throw new Error('Unable to fetch question data.');
